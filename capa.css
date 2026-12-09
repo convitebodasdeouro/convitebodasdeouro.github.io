@@ -506,3 +506,12 @@ footer{background:#795426;color:#f8e9cb;}
 #presenca .presenca-frase{margin:auto auto 0;padding-top:clamp(46px,8svh,90px);} 
 footer{padding:20px 18px 26px; text-align:center;}
 footer .credito-design{margin-top:0;font-size:13px;}
+
+/* Refinamento final: abertura, caligrafia e encontro da foto com a data. */
+#envelope-abertura .fecho p{bottom:calc(100% + clamp(52px,12svh,105px));margin:0;font:500 clamp(11px,2.8vw,15px)/1.5 Montserrat,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#755126;text-shadow:none;max-width:88vw;}
+#historia .historia-frase{font:400 clamp(32px,8vw,49px)/1.18 'Allura','Cormorant Garamond',Georgia,serif;color:#956b2c;letter-spacing:0;text-wrap:balance;}
+#historia .historia-retrato::after{display:none;}
+#historia .historia-retrato img{-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 66%,rgba(0,0,0,.82) 77%,rgba(0,0,0,.35) 90%,transparent 100%);mask-image:linear-gradient(to bottom,#000 0%,#000 66%,rgba(0,0,0,.82) 77%,rgba(0,0,0,.35) 90%,transparent 100%);}
+#celebracao #mapa{touch-action:manipulation;position:relative;z-index:5;pointer-events:auto;}
+#celebracao .local-ilustracao{pointer-events:none;}
+@media(max-width:799px){#celebracao.celebracao-bodas{padding-top:0;min-height:0;}#celebracao .celebracao-data{margin-top:-10px;position:relative;z-index:2;}#celebracao .data-escrita{font-size:clamp(36px,12vw,78px);}}

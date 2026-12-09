@@ -4,7 +4,7 @@ const form = porId('formulario'), mensagem = porId('resposta');
 form.hidden = false; porId('aguarde').hidden = true;
 const modoDemo = porId('modo-demo'); if (modoDemo) modoDemo.hidden = true;
 const mapaLink = porId('mapa');
-if (mapaLink && config.mapa) { mapaLink.href = config.mapa; mapaLink.target = '_blank'; mapaLink.rel = 'noopener noreferrer'; }
+// O destino do mapa é definido diretamente no HTML, sem sobrescrever pelo config.js.
 let envio;
 form.addEventListener('submit', async evento => {
   evento.preventDefault();
