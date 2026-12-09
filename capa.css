@@ -515,3 +515,10 @@ footer .credito-design{margin-top:0;font-size:13px;}
 #celebracao #mapa{touch-action:manipulation;position:relative;z-index:5;pointer-events:auto;}
 #celebracao .local-ilustracao{pointer-events:none;}
 @media(max-width:799px){#celebracao.celebracao-bodas{padding-top:0;min-height:0;}#celebracao .celebracao-data{margin-top:-10px;position:relative;z-index:2;}#celebracao .data-escrita{font-size:clamp(36px,12vw,78px);}}
+
+/* Frase da historia: menor e mais baixa, sem alterar a abertura ou a integracao. */
+#historia .historia-frase{font-size:clamp(27px,6.8vw,42px);line-height:1.20;}
+@media(max-width:799px){
+  #historia.historia-bodas{padding-top:clamp(64px,14svh,126px);}
+  #historia .historia-frase{margin-bottom:clamp(18px,4.5vw,35px);}
+}
