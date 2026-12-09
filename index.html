@@ -9,22 +9,22 @@
 <meta property="og:title" content="Elisa &amp; Renato | Modelo Dabi Visual">
 <meta property="og:description" content="Modelo demonstrativo de convite digital interativo.">
 <meta property="og:url" content="./">
-<meta property="og:image" content="./previa-envelope-folhas-er.jpg">
-<meta property="og:image:secure_url" content="./previa-envelope-folhas-er.jpg">
+<meta property="og:image" content="./previa-envelope-champagne.jpg">
+<meta property="og:image:secure_url" content="./previa-envelope-champagne.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Convite especial de Elisa e Renato">
-<meta name="twitter:image" content="./previa-envelope-folhas-er.jpg">
+<meta name="twitter:image" content="./previa-envelope-champagne.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Elisa &amp; Renato | Modelo Dabi Visual">
 <meta name="twitter:description" content="Modelo demonstrativo de convite digital interativo.">
 <link rel="stylesheet" href="./estilo.css?v=8ef8e40180">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@400;500&display=swap">
-<link rel="stylesheet" href="./capa.css?v=logo-6">
-<script defer src="./config.js?v=09bde83e20"></script><script defer src="./convite.js?v=presenca-nomes2"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;1,6..96,500&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@400;500&display=swap">
+<link rel="stylesheet" href="./capa.css?v=portfolio-champagne-4">
+<script defer src="./config.js?v=09bde83e20"></script><script defer src="./convite.js?v=portfolio-mapa-3"></script>
 <script defer src="./abertura.js?v=folhas-2"></script>
 <style>
 .credito-design {display:block;margin-top:5px;color:#eed9b7;font:400 12px/1.5 Montserrat,Arial,sans-serif;text-align:center;}
@@ -65,14 +65,21 @@
 #presentes [hidden] {display:none!important;}
 </style>
 
-<script defer src="./presentes.js?v=modelo1"></script>
+<style>
+#presentes .lista{background:#fcf8ed;border-color:#d9bc87;color:#795426;}
+#presentes summary span{background:linear-gradient(115deg,#fbf3dd,#e2cea0);border-color:#a58851;color:#795426;}
+#presentes select{color:#795426;border-color:#b28b50;}
+#presentes #pix-copiar{background:#795426;color:#fff6e4;border-color:#c5a263;}
+#presentes #pix-qr{width:172px;height:auto;padding:0;background:white;border:1px solid #c8b99b;}
+#presentes .pix-aviso{font-size:11px;color:#80623d;margin:.35rem 0 .5rem;}
+</style><script defer src="./presentes.js?v=portfolio-qr-3"></script>
 </head><body>
 <section id="envelope-abertura" class="envelope-intro" hidden aria-label="Abertura do convite">
   <div class="envelope-folhas">
     <div class="dobra frente"></div>
     <div class="dobra aba"></div>
     <div class="fecho">
-      <p>Um convite especial</p>
+      <p>Uma celebração inesquecível</p>
       <button id="abrir-envelope" aria-label="Abrir o convite de Elisa e Renato" type="button"><img src="./selo-er.webp" alt="" draggable="false"></button>
       <button id="abrir-envelope-texto" type="button">Toque no selo para abrir</button>
     </div>
@@ -91,12 +98,11 @@
       <h1>Elisa <span>&amp;</span> Renato</h1>
       <p>BODAS DE OURO</p>
     </div>
-    <img class="capa-monograma" src="./monograma.png" alt="E e R" width="1340" height="586">
   </div>
 </section>
 <section id="historia" class="historia-bodas" aria-label="Nossa história">
   <div class="historia-conteudo">
-    <p class="historia-frase">Ao longo dos anos, construímos uma família, compartilhamos sonhos e colecionamos memórias. Agora, queremos celebrar essa história ao lado de vocês.</p>
+    <p class="historia-frase">Entre tantas lembranças, o nosso maior presente foi construir uma vida a dois. Que alegria celebrar cinquenta anos dessa história com quem faz parte dela!</p>
     <div class="historia-retrato"><img src="./casal.webp" alt="Elisa e Renato juntos" width="1334" height="1179" decoding="async"></div>
   </div>
 </section>
@@ -109,17 +115,15 @@
       <img class="local-ilustracao" src="./jardim-ilustracao.svg" alt="" loading="lazy" decoding="async">
       <div class="local-conteudo">
         <h2 class="local-rotulo">Local:</h2>
-        <div class="marca-local marca-ficticia"><span>Jardim Aurora</span><small>ESPAÇO DE EVENTOS</small></div>
-        <p class="local-endereco">Local ilustrativo · Evento fictício</p>
-        <a id="mapa" href="#celebracao" aria-label="Como chegar, demonstração"><svg viewBox="0 0 24 24" width="27" height="27" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>Como chegar</span></a>
-        <p id="mapa-status" role="status" hidden>Local fictício, apenas para demonstração.</p>
+        <div class="marca-local marca-ficticia"><span>Casa Jardim</span><small>ESPAÇO FESTAS E EVENTOS</small></div>
+        <a id="mapa" href="https://www.google.com/maps?sca_esv=be61620d871ae623&amp;udm&amp;fvr=1&amp;pvq=Cg0vZy8xMWsza25sZ2Q2IhcKEWVzcGHDp28gZGUgZmVzdGFzEAIYA4kBSkb2sqDwpy0&amp;lqi=ChRlc3Bhw6dvIGRlIGZlc3RhcyBiaEiG86SajrGAgAhaIhAAEAEQAhgAGAIYAyIUZXNwYcOnbyBkZSBmZXN0YXMgYmiSAQtldmVudF92ZW51ZZoBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQyMU5kR013VGtaVk1VNU9WMFJDVldOdFVuUmhNbVJ4VmtoS2MxbHVZeEFC-gEECAAQNw&amp;vet=10CAAQoqAOahcKEwj43MvB4caYAxUAAAAAHQAAAAAQEQ..i&amp;cs=0&amp;um=1&amp;ie=UTF-8&amp;fb=1&amp;gl=br&amp;sa=X&amp;ftid=0xa697fb22bba589:0x2da7f0a0b2f6464a" target="_blank" rel="noopener noreferrer" aria-label="Como chegar à Casa Jardim"><svg viewBox="0 0 24 24" width="27" height="27" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>Como chegar</span></a>
       </div>
     </div>
     <div id="contagem" aria-label="Tempo até a celebração" hidden></div>
 <details id="presentes">
 <summary><img src="./presente.webp" width="266" height="282" alt=""><span>Presentear o casal</span></summary>
 <div class="lista">
-<p><label for="momento-presente">Escolha um presente simbólico abaixo.</label><br>Demonstração de presente simbólico via Pix.</p>
+<p><label for="momento-presente">Escolha um presente simbólico abaixo.</label></p>
 <select id="momento-presente">
 <option value="">Selecione uma opção</option>
 <option value="80">Café da manhã a dois — R$ 80</option>
@@ -130,7 +134,7 @@
 </select>
 <label id="pix-livre" hidden>Valor do presente (R$)
 <input id="pix-valor" inputmode="decimal" autocomplete="off" placeholder="Ex.: 95,50"></label>
-<div id="pix-pagamento" hidden><p id="presente-valor"></p><div id="pix-qr" aria-label="Ilustração de QR Code, sem validade"></div><p><strong>Pix demonstrativo — sem valor real.</strong><br>Nenhum pagamento será realizado.</p><button type="button" class="botao" id="pix-copiar">Simular copiar Pix</button></div>
+<div id="pix-pagamento" hidden><p id="presente-valor"></p><div id="pix-qr"><img src="./qr-ilustrativo.png" alt="QR Code ilustrativo, não é um código de pagamento" width="330" height="330"></div><p class="pix-aviso">Código ilustrativo</p><button type="button" class="botao" id="pix-copiar">Copiar código</button></div>
 <p class="orientacao" role="status"></p>
 </div>
 </details>
@@ -147,6 +151,6 @@
 
 <p class="presenca-frase">Será uma alegria ter você conosco nesse dia tão especial.</p>
 </section>
-</main><footer>Elisa &amp; Renato · Bodas de Ouro<small class="credito-design">Modelo demonstrativo · Criado por <a href="https://www.instagram.com/dabivisualdesign/" target="_blank" rel="noopener noreferrer">@dabivisualdesign</a></small></footer>
+</main><footer>Elisa &amp; Renato · Bodas de Ouro<small class="credito-design">Portfólio · Criado por <a href="https://www.instagram.com/dabivisualdesign/" target="_blank" rel="noopener noreferrer">@dabivisualdesign</a></small></footer>
 </body>
 </html>

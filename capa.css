@@ -328,7 +328,7 @@ body.envelope-ativo:not(.revelando) .capa-bodas * {animation-play-state:paused!i
   border-radius:14px;background:#fff5dc;color:#57370d;box-shadow:0 6px 18px #42290726;
   font:600 clamp(16px,4vw,20px)/1.45 Montserrat,Arial,sans-serif;text-align:center;
 }
-#presenca #resposta[data-estado="confirmado"] {background:#f7faed;border-color:#c3ce9f;color:#344727;}
+#presenca #resposta[data-estado="confirmado"] {background:#fff3db;border-color:#dfc58e;color:#69491e;}
 #presenca #resposta strong {display:block;font-size:1.14em;}
 #presenca #resposta small {display:block;margin-top:.45em;font-size:.91em;font-weight:500;}
 #presenca #resposta[data-estado="enviando"]::before {content:"";display:inline-block;width:.85em;height:.85em;margin-right:.6em;border:2px solid #dec999;border-top-color:#785221;border-radius:50%;animation:girar-status .9s linear infinite;}
@@ -356,3 +356,95 @@ body.envelope-ativo:not(.revelando) .capa-bodas * {animation-play-state:paused!i
 #presentes #pix-qr{width:120px;height:120px;padding:10px;border:1px solid #cfb68a;background:#fff;display:grid;place-items:center;margin:10px auto;position:relative;}
 #presentes #pix-qr::after{content:'DEMO';position:absolute;inset:0;display:grid;place-items:center;font:700 20px Montserrat,sans-serif;color:#7b5320;background:#fff9;transform:rotate(-12deg);}
 #presentes #pix-qr svg{width:100%;height:100%;}
+
+/* Dabi Visual: identidade champagne / ouro, independente do convite original. */
+:root{--dabi-tinta:#795426;--dabi-bronze:#63411f;--dabi-ouro:#a77c37;--dabi-ouro-claro:#e5c68b;--dabi-papel:#f5eee3;--dabi-transicao:#e4cb9d;--dabi-final:#bd9556;}
+html,body{background:var(--dabi-papel);color:var(--dabi-tinta);}
+.abertura-bodas{--ouro-escuro:#8a6630;--ouro-nomes:#795426;--ouro-transicao:var(--dabi-transicao);--ouro-acetinado:linear-gradient(125deg,#8b6630 0%,#c6a567 35%,#e0c58c 53%,#b28b4d 76%,#96703b 100%);background-color:#f1e6d3; background-image:linear-gradient(#fff6e54a,#fff6e54a),url('./textura-papel.webp');background-size:auto,640px auto;}
+#inicio.capa-bodas{min-height:82svh;padding:clamp(32px,8svh,90px) 18px clamp(20px,5svh,48px);}
+#inicio.capa-bodas::before{filter:saturate(.65) hue-rotate(0deg);opacity:.86;}
+#inicio.capa-bodas .capa-marco{margin:0;--tamanho-numero:clamp(120px,min(45vw,31svh),235px);}
+#inicio.capa-bodas .capa-numero{font-size:var(--tamanho-numero);}
+#inicio.capa-bodas .capa-anos{color:#967034;margin-top:calc(-.33 * var(--tamanho-numero));}
+#inicio.capa-bodas .capa-assinatura{margin-top:clamp(24px,5svh,48px);}
+#inicio.capa-bodas .capa-assinatura h1{color:var(--dabi-tinta);font-size:clamp(32px,11.5vw,82px);}
+#inicio.capa-bodas .capa-assinatura h1 span{color:#c29b53;}
+#inicio.capa-bodas .capa-assinatura p{color:#946c32;}
+#historia.historia-bodas{background:linear-gradient(180deg,transparent 0%,transparent 30%,#e4cb9d69 64%,var(--dabi-transicao) 100%);padding-top:clamp(18px,4vw,55px);}
+#historia .historia-frase{color:var(--dabi-tinta);font-weight:600;}
+#historia.historia-bodas::before{filter:saturate(.5) hue-rotate(0deg);}
+#celebracao.celebracao-bodas{background:linear-gradient(180deg,var(--dabi-transicao) 0%,#d5b378 18%,#f8ebd0 48%,#e8d0a2 72%,var(--dabi-final) 100%);}
+#celebracao.celebracao-bodas::before{filter:saturate(.45) hue-rotate(0deg);opacity:.19;}
+#celebracao .data-escrita,#celebracao .hora-escrita{color:#795426;text-shadow:none;}
+#celebracao .data-ponto{color:#b3873d;}
+#celebracao .local-rotulo,#celebracao .marca-ficticia{color:var(--dabi-tinta);}
+#celebracao .marca-ficticia span{font-style:normal;font-weight:600;}
+#celebracao .marca-ficticia small{color:#8a6630;letter-spacing:.15em;}
+#celebracao .local-ilustracao{opacity:.15;}
+#celebracao #mapa:not([hidden]){background:var(--dabi-tinta);color:#fff5df;}
+#celebracao #mapa svg{color:#e4c78c;}
+#presentes .lista{background:#fcf8ed;border-color:#d9bc87;color:#795426;}
+#presentes summary span{background:linear-gradient(115deg,#fbf3dd,#e2cea0);border-color:#a58851;color:#795426;}
+#presentes select{color:#795426;border-color:#b28b50;}
+#presentes #pix-copiar{background:var(--dabi-tinta);color:#fff6e4;border-color:#c5a263;}
+#presentes #pix-qr{width:172px;height:auto;aspect-ratio:1;padding:0;background:white;border:1px solid #c8b99b;display:block;}
+#presentes #pix-qr::after{content:none;display:none;}
+#presentes #pix-qr img{display:block;width:100%;height:auto;}
+#presentes .pix-aviso{font-size:11px;color:#80623d;margin:.35rem 0 .5rem;}
+#presenca.bloco{background:linear-gradient(to bottom,var(--dabi-final) 0%,#a17b43 24%,#795426 100%);min-height:80svh;}
+#presenca h2,#presenca #formulario label,#presenca .presenca-frase{color:#fff4db;}
+#presenca #formulario:not([hidden]){background:#ffffff1c;border-color:#e2c78a55;}
+#presenca #formulario input{background:#faf7ee;color:#65451f;}
+#presenca #formulario button.botao{background:#d5bb7b;color:#63411f;border-color:#e8d5a9;}
+footer{background:#795426;color:#f8e9cb;}
+.credito-design{color:#e1d0aa;}
+/* Envelope ocupa toda a tela; no desktop, abas horizontais verdadeiras em CSS. */
+#envelope-abertura{background:#e5cda7;}
+#envelope-abertura.opening{background:transparent;}
+#envelope-abertura .envelope-folhas{width:100%;height:100%;max-width:none;}
+#envelope-abertura .dobra{background-image:linear-gradient(110deg,#b2874755,#e2c59150),url('./envelope-folhas.webp');background-blend-mode:multiply,normal;}
+#envelope-abertura .fecho{top:55%;width:clamp(90px,32vw,158px);}
+#envelope-abertura .fecho p,#envelope-abertura #abrir-envelope-texto{color:#755126;text-shadow:0 1px 1px #fffbeb55;}
+#envelope-abertura #abrir-envelope-texto{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:clamp(24px,6vw,32px);}
+@media(min-width:800px) and (min-aspect-ratio:4/3){
+  #envelope-abertura .dobra{background-blend-mode:multiply,normal;background-size:cover,cover;}
+  #envelope-abertura .frente{background-image:linear-gradient(0deg,#d6b47c55,#bd925255),url('./textura-papel.webp');background-size:auto,640px auto;clip-path:polygon(0 29%,50% 61%,100% 29%,100% 100%,0 100%);}
+  #envelope-abertura .aba{background-image:linear-gradient(115deg,#e4c69366,#ae7f3b66),url('./capa-desktop.webp');clip-path:polygon(0 0,100% 0,100% 29%,50% 61%,0 29%);background-position:center,center top;}
+  #envelope-abertura .envelope-folhas:not(:has(.opening))::before{content:'';position:absolute;inset:0;pointer-events:none;}
+  #envelope-abertura .aba::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(transparent 78%,#8e653324);}
+  #envelope-abertura .fecho{top:59%;width:clamp(104px,20vh,150px);}
+  #envelope-abertura .fecho p{font-size:14px;}
+  #envelope-abertura #abrir-envelope-texto{font-size:30px;}
+  #inicio.capa-bodas{min-height:85svh;padding:35px 36px 45px;}
+  #inicio.capa-bodas .capa-marco{--tamanho-numero:clamp(160px,30svh,255px);}
+  #historia.historia-bodas{min-height:76svh;align-items:end;}
+  #historia .historia-conteudo{padding-inline:36px;gap:clamp(30px,5vw,80px);}
+  #historia .historia-frase{font-size:clamp(30px,3vw,43px);}
+  #celebracao .celebracao-conteudo{max-width:1100px;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:42px 60px;}
+  #celebracao .celebracao-data,#celebracao .celebracao-espaco{min-width:0;}
+  #presenca.bloco{padding-top:60px;}
+}
+@media(max-width:360px){#inicio.capa-bodas .capa-assinatura h1{font-size:11.3vw;}#envelope-abertura .fecho p{font-size:10px;}#envelope-abertura #abrir-envelope-texto{font-size:23px;}}
+@media(min-width:800px) and (min-aspect-ratio:4/3){
+  #envelope-abertura .frente{background-size:100% 100%,640px auto;background-repeat:no-repeat,repeat;}
+  #envelope-abertura .aba{background-repeat:no-repeat,no-repeat;}
+}
+
+/* Refinamento champagne: tipografia e contraste, sem alteração dos fluxos. */
+#inicio.capa-bodas .capa-assinatura h1 {
+ font-family:'Bodoni Moda', 'Cormorant Garamond', Georgia, serif;
+ font-style:italic;font-weight:500; font-optical-sizing:auto;
+ font-size:clamp(30px,10.4vw,76px);letter-spacing:-.055em;
+ color:#8a6630;line-height:1.27;
+}
+#inicio.capa-bodas .capa-assinatura h1 span {font-family:'Cormorant Garamond',Georgia,serif;font-style:normal;font-size:.8em;color:#b3873d;}
+#inicio.capa-bodas .capa-anos{color:#9b732f;}
+#inicio.capa-bodas .capa-assinatura p{color:#8a6630;}
+#historia .historia-frase{color:#795426;}
+#celebracao .data-escrita,#celebracao .hora-escrita{color:#76501f;}
+#presenca.bloco{background:linear-gradient(to bottom,#bd9556 0%,#a17b43 24%,#795426 100%);}
+#presenca #formulario button.botao{background:#eed6a5;color:#65451f;}
+#envelope-abertura .fecho p,#envelope-abertura #abrir-envelope-texto{color:#755126;}
+@media(max-width:360px){#inicio.capa-bodas .capa-assinatura h1{font-size:10.1vw;}}
+
+#envelope-abertura .fecho p{width:max-content;max-width:90vw;text-align:center;line-height:1.35;letter-spacing:.14em;}
