@@ -448,3 +448,61 @@ footer{background:#795426;color:#f8e9cb;}
 @media(max-width:360px){#inicio.capa-bodas .capa-assinatura h1{font-size:10.1vw;}}
 
 #envelope-abertura .fecho p{width:max-content;max-width:90vw;text-align:center;line-height:1.35;letter-spacing:.14em;}
+
+
+/* Ajustes finais solicitados em 09/12 */
+#envelope-abertura .fecho{top:54%;}
+#envelope-abertura .fecho p{
+  bottom:calc(100% + 18px);
+  margin:0;
+  color:#be9850;
+  text-shadow:none;
+  font-family:'Allura', cursive;
+  font-size:clamp(31px,7vw,52px);
+  letter-spacing:.01em;
+  line-height:1.05;
+  text-transform:none;
+}
+#envelope-abertura #abrir-envelope-texto{margin-top:14px;color:#7d5924;}
+@media(max-width:480px){
+  #envelope-abertura .fecho p{bottom:calc(100% + 24px);font-size:clamp(28px,8vw,42px);}
+}
+
+#historia.historia-bodas{
+  background:linear-gradient(180deg,transparent 0%,transparent 22%,rgba(228,203,157,.35) 58%,rgba(228,203,157,.85) 76%,var(--dabi-transicao) 100%);
+}
+#historia .historia-frase{
+  font-size:clamp(27px,6.4vw,42px);
+  line-height:1.24;
+  max-width:720px;
+}
+#historia .historia-retrato{position:relative; width:min(100%,690px);}
+#historia .historia-retrato::after{
+  content:''; position:absolute; left:0; right:0; bottom:-1px; height:26%; pointer-events:none;
+  background:linear-gradient(to bottom, rgba(228,203,157,0) 0%, rgba(228,203,157,.55) 42%, var(--dabi-transicao) 92%);
+}
+#historia .historia-retrato img{
+  -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 72%,rgba(0,0,0,.7) 84%,transparent 100%);
+  mask-image:linear-gradient(to bottom,#000 0%,#000 72%,rgba(0,0,0,.7) 84%,transparent 100%);
+}
+@media(min-width:800px){
+  #historia .historia-conteudo{align-items:end;}
+}
+
+#celebracao .data-escrita{font-size:clamp(44px,13vw,88px); color:#fff8e7; text-shadow:0 2px 6px rgba(120,80,32,.18);} 
+#celebracao .hora-escrita{font-size:clamp(40px,9.4vw,58px); color:#fff8e7; text-shadow:0 2px 5px rgba(120,80,32,.18);} 
+#celebracao .local-conteudo{position:relative; z-index:2;}
+#celebracao #mapa:not([hidden]){position:relative; z-index:3; pointer-events:auto; background:#8b6327; color:#fff6e2; border:1px solid #d9bb79; box-shadow:0 6px 16px rgba(93,60,16,.18);} 
+#celebracao #mapa svg{color:#f3d690;}
+#celebracao .local-endereco{margin:-10px 0 2px; color:#7a5729; font:500 clamp(12px,3.3vw,14px)/1.45 Montserrat,Arial,sans-serif; text-align:center;}
+
+#presentes #pix-qr{width:min(100%,180px);padding:10px;}
+#presentes #pix-qr img{display:block;width:100%;height:auto;}
+#presentes .pix-aviso{display:none !important;}
+
+#presenca.bloco{padding-top:clamp(56px,10vw,88px);} 
+#presenca h2{margin:0 auto 28px;}
+#presenca .modo-demo{display:none !important;}
+#presenca .presenca-frase{margin:auto auto 0;padding-top:clamp(46px,8svh,90px);} 
+footer{padding:20px 18px 26px; text-align:center;}
+footer .credito-design{margin-top:0;font-size:13px;}

@@ -2,7 +2,9 @@ const porId = id => document.getElementById(id);
 const config = conviteConfig;
 const form = porId('formulario'), mensagem = porId('resposta');
 form.hidden = false; porId('aguarde').hidden = true;
-porId('modo-demo').hidden = !!config.formulario;
+const modoDemo = porId('modo-demo'); if (modoDemo) modoDemo.hidden = true;
+const mapaLink = porId('mapa');
+if (mapaLink && config.mapa) { mapaLink.href = config.mapa; mapaLink.target = '_blank'; mapaLink.rel = 'noopener noreferrer'; }
 let envio;
 form.addEventListener('submit', async evento => {
   evento.preventDefault();
@@ -28,6 +30,4 @@ form.addEventListener('submit', async evento => {
   } catch {mensagem.dataset.estado='erro';mensagem.textContent='Não recebemos a confirmação. Tente novamente nesta página.';botao.textContent='Tentar novamente';botao.disabled=false;form.elements.nome.readOnly=false;}
   finally {clearTimeout(timer);}
 });
-const mapa=porId('mapa');
-if(config.mapa){mapa.href=config.mapa;mapa.target='_blank';mapa.rel='noopener noreferrer';}
-else mapa.addEventListener('click',e=>{e.preventDefault();porId('mapa-status').hidden=false;});
+// O link do local deste modelo está no HTML. A configuração RSVP permanece independente.
