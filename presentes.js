@@ -1,0 +1,7 @@
+(()=>{const select=document.getElementById('momento-presente'), field=document.getElementById('pix-valor'), livre=document.getElementById('pix-livre'), panel=document.getElementById('pix-pagamento'), status=document.querySelector('#presentes .orientacao'), qr=document.getElementById('pix-qr');
+const brl=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'});
+// Decorative pattern only; deliberately not a valid QR or payment payload.
+let pattern='';for(let y=0;y<19;y++)for(let x=0;x<19;x++)if((x*7+y*11+x*y)%5<2)pattern+=`<rect x="${x}" y="${y}" width="1" height="1"/>`;
+qr.innerHTML=`<svg viewBox="0 0 19 19" aria-hidden="true" fill="#68451d">${pattern}</svg>`;
+function update(){livre.hidden=select.value!=='livre';let raw=(select.value==='livre'?field.value:select.value).trim();let amount=Number(raw.replace(',','.'));let valid=/^\d{1,8}([,.]\d{1,2})?$/.test(raw)&&amount>0;panel.hidden=!valid;status.textContent='';if(valid)document.getElementById('presente-valor').textContent='Presente simbólico de '+brl.format(amount);}
+select.addEventListener('change',update);field.addEventListener('input',update);document.getElementById('pix-copiar').addEventListener('click',()=>{status.textContent='Simulação concluída. Nenhum código de pagamento real foi gerado.';});update();})();

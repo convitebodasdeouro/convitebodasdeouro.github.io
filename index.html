@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elisa &amp; Renato | Modelo Dabi Visual</title>
+<meta name="description" content="Modelo demonstrativo de convite digital interativo.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Elisa &amp; Renato | Modelo Dabi Visual">
+<meta property="og:description" content="Modelo demonstrativo de convite digital interativo.">
+<meta property="og:url" content="./">
+<meta property="og:image" content="./previa-envelope-folhas-er.jpg">
+<meta property="og:image:secure_url" content="./previa-envelope-folhas-er.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Convite especial de Elisa e Renato">
+<meta name="twitter:image" content="./previa-envelope-folhas-er.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Elisa &amp; Renato | Modelo Dabi Visual">
+<meta name="twitter:description" content="Modelo demonstrativo de convite digital interativo.">
+<link rel="stylesheet" href="./estilo.css?v=8ef8e40180">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@400;500&display=swap">
+<link rel="stylesheet" href="./capa.css?v=logo-6">
+<script defer src="./config.js?v=09bde83e20"></script><script defer src="./convite.js?v=presenca-nomes2"></script>
+<script defer src="./abertura.js?v=folhas-2"></script>
+<style>
+.credito-design {display:block;margin-top:5px;color:#eed9b7;font:400 12px/1.5 Montserrat,Arial,sans-serif;text-align:center;}
+.credito-design a {color:inherit;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:4px 0;}
+.credito-design a:focus-visible {outline:2px solid currentColor;outline-offset:2px;}
+</style>
+<style>
+#historia .historia-retrato img {object-fit:contain;object-position:center;}
+#presentes {box-sizing:border-box;width:min(100%,30rem);margin:1rem auto;text-align:center;}
+#celebracao #contagem {display:none!important;}
+@media(max-width:799px){
+  #celebracao .celebracao-espaco {padding-bottom:0;}
+}
+#celebracao #presentes {grid-column:1/-1;justify-self:center;margin:16px auto 0;}
+#presentes summary {cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px;width:fit-content;max-width:100%;margin:auto;list-style:none;}
+#presentes summary::-webkit-details-marker {display:none;}
+#presentes summary img {width:clamp(105px,30vw,140px);height:auto;filter:drop-shadow(0 4px 3px #63421855);}
+#presentes summary span {display:block;padding:6px 15px;color:#4c2814;background:linear-gradient(115deg,#fff5dc,#f4dfb6);border:2px solid #b8822c;border-radius:13px;box-shadow:inset 0 0 0 1px #fff4d5,0 2px 3px #71471138;font:500 clamp(17px,4.5vw,22px)/1.25 Montserrat,Arial,sans-serif;}
+#presentes summary:focus-visible {outline:2px solid #603d14;outline-offset:5px;border-radius:8px;}
+@media(prefers-reduced-motion:no-preference){
+  #presentes summary img {animation:pulo-presente 2.3s ease-in-out infinite;}
+}
+@keyframes pulo-presente {0%,48%,100% {transform:translateY(0);} 24% {transform:translateY(-12px);}}
+#presentes .lista {margin:.8rem auto;padding:1.2rem;background:#fffaf2;color:#503c28;border:1px solid #dac8a9;border-radius:1rem;font:400 .9rem/1.6 Montserrat,Arial,sans-serif;}
+#presentes .lista p {color:inherit;font:inherit;margin:0 0 .7rem;}
+#presentes select {box-sizing:border-box;width:100%;padding:.8rem .35rem;font:inherit;color:#503c28;background:white;border:1px solid #ab884e;border-radius:.45rem;}
+#presentes code {overflow-wrap:anywhere;user-select:all;}
+#presentes .orientacao:not(:empty) {margin:.8rem 0;}
+#presentes button {margin:.5rem auto;padding:.6rem 1rem;}
+#presentes [hidden] {display:none;}
+#presentes #pix-qr {width:min(100%,232px);margin:16px auto 12px;}
+#pix-qr svg {display:block;width:100%;height:auto;}
+#pix-livre {display:block;margin:12px 0;}
+#pix-valor,#pix-manual {box-sizing:border-box;display:block;width:100%;margin-top:5px;padding:10px;font-size:16px;}
+#presentes .pix-chave {border-top:1px solid #dfcba3;margin-top:18px;padding-top:16px;}
+#presentes .pix-chave p {margin:8px 0;}
+#presentes #pix-copiar,#presentes #copiar-cpf {background:#65471e;color:#fff6dd;border:1px solid #bd9957;border-radius:20px;padding:10px 18px;cursor:pointer;}
+#presentes [hidden] {display:none!important;}
+</style>
+
+<script defer src="./presentes.js?v=modelo1"></script>
+</head><body>
+<section id="envelope-abertura" class="envelope-intro" hidden aria-label="Abertura do convite">
+  <div class="envelope-folhas">
+    <div class="dobra frente"></div>
+    <div class="dobra aba"></div>
+    <div class="fecho">
+      <p>Um convite especial</p>
+      <button id="abrir-envelope" aria-label="Abrir o convite de Elisa e Renato" type="button"><img src="./selo-er.webp" alt="" draggable="false"></button>
+      <button id="abrir-envelope-texto" type="button">Toque no selo para abrir</button>
+    </div>
+  </div>
+</section>
+<main id="convite-principal">
+<div class="abertura-bodas">
+<section class="capa-bodas" id="inicio" aria-label="Bodas de Ouro de Elisa e Renato">
+  <div class="capa-legado" hidden><picture hidden id="capa"><source media="(min-width: 800px)"><img alt=""></picture></div>
+  <div class="capa-composicao">
+    <div class="capa-marco">
+      <span class="capa-numero" aria-label="50"><span class="capa-digito capa-cinco" aria-hidden="true">5</span><span class="capa-digito capa-zero" aria-hidden="true">0</span></span>
+      <p class="capa-anos">anos de amor</p>
+    </div>
+    <div class="capa-assinatura">
+      <h1>Elisa <span>&amp;</span> Renato</h1>
+      <p>BODAS DE OURO</p>
+    </div>
+    <img class="capa-monograma" src="./monograma.png" alt="E e R" width="1340" height="586">
+  </div>
+</section>
+<section id="historia" class="historia-bodas" aria-label="Nossa história">
+  <div class="historia-conteudo">
+    <p class="historia-frase">Ao longo dos anos, construímos uma família, compartilhamos sonhos e colecionamos memórias. Agora, queremos celebrar essa história ao lado de vocês.</p>
+    <div class="historia-retrato"><img src="./casal.webp" alt="Elisa e Renato juntos" width="1334" height="1179" decoding="async"></div>
+  </div>
+</section>
+<section id="celebracao" class="celebracao-bodas" aria-label="Data, horário e local">
+  <div class="celebracao-conteudo">
+    <div class="celebracao-data">
+      <time datetime="2027-06-19T18:00:00-03:00" aria-label="19 de junho de 2027, às 18 horas"><span class="data-escrita"><span class="data-dia">19</span><span class="data-ponto" aria-hidden="true">•</span><span class="data-mes">JUN</span><span class="data-ponto" aria-hidden="true">•</span><span class="data-ano">2027</span></span><span class="hora-escrita">18h</span></time>
+    </div>
+    <div class="celebracao-espaco">
+      <img class="local-ilustracao" src="./jardim-ilustracao.svg" alt="" loading="lazy" decoding="async">
+      <div class="local-conteudo">
+        <h2 class="local-rotulo">Local:</h2>
+        <div class="marca-local marca-ficticia"><span>Jardim Aurora</span><small>ESPAÇO DE EVENTOS</small></div>
+        <p class="local-endereco">Local ilustrativo · Evento fictício</p>
+        <a id="mapa" href="#celebracao" aria-label="Como chegar, demonstração"><svg viewBox="0 0 24 24" width="27" height="27" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>Como chegar</span></a>
+        <p id="mapa-status" role="status" hidden>Local fictício, apenas para demonstração.</p>
+      </div>
+    </div>
+    <div id="contagem" aria-label="Tempo até a celebração" hidden></div>
+<details id="presentes">
+<summary><img src="./presente.webp" width="266" height="282" alt=""><span>Presentear o casal</span></summary>
+<div class="lista">
+<p><label for="momento-presente">Escolha um presente simbólico abaixo.</label><br>Demonstração de presente simbólico via Pix.</p>
+<select id="momento-presente">
+<option value="">Selecione uma opção</option>
+<option value="80">Café da manhã a dois — R$ 80</option>
+<option value="120">Um brinde aos 50 anos de casados — R$ 120</option>
+<option value="180">Jantar de aniversário de casamento — R$ 180</option>
+<option value="250">Um passeio a dois — R$ 250</option>
+<option value="livre">Escolher outro valor</option>
+</select>
+<label id="pix-livre" hidden>Valor do presente (R$)
+<input id="pix-valor" inputmode="decimal" autocomplete="off" placeholder="Ex.: 95,50"></label>
+<div id="pix-pagamento" hidden><p id="presente-valor"></p><div id="pix-qr" aria-label="Ilustração de QR Code, sem validade"></div><p><strong>Pix demonstrativo — sem valor real.</strong><br>Nenhum pagamento será realizado.</p><button type="button" class="botao" id="pix-copiar">Simular copiar Pix</button></div>
+<p class="orientacao" role="status"></p>
+</div>
+</details>
+  </div>
+</section>
+</div>
+<section id="presenca" class="bloco"><h2>Confirme sua presença</h2>
+<p id="aguarde">As confirmações abrem em breve.</p>
+<form id="formulario" hidden>
+<label for="nome-convidado"><span>Nome(s) conforme o convite</span><input id="nome-convidado" placeholder="Ex.: Ana e João" name="nome" autocomplete="name" maxlength="120" required></label>
+<button class="botao" type="submit">Confirmar presença</button>
+</form>
+<p id="resposta" role="status"></p><p id="modo-demo" class="modo-demo">Modelo demonstrativo · confirmação de teste</p>
+
+<p class="presenca-frase">Será uma alegria ter você conosco nesse dia tão especial.</p>
+</section>
+</main><footer>Elisa &amp; Renato · Bodas de Ouro<small class="credito-design">Modelo demonstrativo · Criado por <a href="https://www.instagram.com/dabivisualdesign/" target="_blank" rel="noopener noreferrer">@dabivisualdesign</a></small></footer>
+</body>
+</html>
