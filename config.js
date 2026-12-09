@@ -1,7 +1,5 @@
-// Modelo independente: vazio = demonstração local.
-// Cole somente a URL /exec do Apps Script da NOVA planilha Dabi.
 const conviteConfig = {
-  formulario: '',
-  mapa: 'https://www.google.com/maps/search/?api=1&query=CASA+JARDIM+Espa%C3%A7o+Festas+e+Eventos',
-  dataCurta: '19/06'
+  formulario: "https://script.google.com/macros/s/AKfycbwUlfMQMxX-TxQWQiQGcsY-KQyn0cXfW5t9dGIlFA6HNbKrtNm-ysngKjvZG17WaR0X8Q/exec",
+  mapa: "https://maps.app.goo.gl/k8c2R7pzY3Z87gsEA",
+  dataCurta: "19/06"
 };
